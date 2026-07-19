@@ -1,0 +1,256 @@
+.header {
+
+    position: fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:
+    rgba(11,18,32,.65);
+
+    backdrop-filter: blur(15px);
+
+    border-bottom:
+    1px solid rgba(255,255,255,.08);
+
+}
+
+
+
+.header-container {
+
+    height:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+
+
+.logo {
+
+    font-size:30px;
+
+    font-weight:800;
+
+    letter-spacing:-1px;
+
+}
+
+
+
+.logo span {
+
+    color:var(--primary);
+
+}
+
+
+
+.nav {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+}
+
+
+
+.nav a {
+
+    color:var(--text-light);
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+
+.nav a:hover {
+
+    color:white;
+
+}
+
+
+
+.header-actions {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+
+
+.language-switch {
+
+    display:flex;
+
+    gap:5px;
+
+    padding:5px;
+
+    background:rgba(255,255,255,.06);
+
+    border-radius:12px;
+
+}
+
+
+
+.language-switch button {
+
+    background:transparent;
+
+    color:var(--text-light);
+
+    padding:7px 10px;
+
+    border-radius:8px;
+
+    font-weight:700;
+
+}
+
+
+
+.language-switch button.active {
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+
+
+.header-btn {
+
+    padding:12px 24px;
+
+}
+
+
+
+.burger {
+
+    display:none;
+
+    flex-direction:column;
+
+    gap:5px;
+
+    background:none;
+
+}
+
+
+
+.burger span {
+
+    width:26px;
+
+    height:3px;
+
+    background:white;
+
+    border-radius:10px;
+
+}
+
+
+
+@media(max-width:900px){
+
+
+.header-container{
+
+    height:80px;
+
+}
+
+
+.nav {
+
+
+    position:absolute;
+
+    top:80px;
+
+    left:20px;
+
+    right:20px;
+
+
+    background:#111827;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    border-radius:20px;
+
+
+    padding:30px;
+
+
+    flex-direction:column;
+
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transform:translateY(-20px);
+
+
+    transition:.3s;
+
+}
+
+
+
+.nav.active {
+
+    opacity:1;
+
+    pointer-events:auto;
+
+    transform:translateY(0);
+
+}
+
+
+
+.header-btn {
+
+    display:none;
+
+}
+
+
+
+.burger {
+
+    display:flex;
+
+}
+
+
+
+}

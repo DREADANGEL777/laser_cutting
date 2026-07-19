@@ -1,0 +1,211 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Manrope", sans-serif;
+    background: #0b1220;
+    color: #ffffff;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===========================
+   VARIABLES
+=========================== */
+
+:root {
+
+    --bg: #0B1120;
+    --bg-light: #111827;
+    --surface: #1E293B;
+
+    --primary: #2563EB;
+    --primary-hover: #1D4ED8;
+
+    --accent: #38BDF8;
+
+    --white: #FFFFFF;
+
+    --text: #E5E7EB;
+    --text-light: #94A3B8;
+
+    --border: rgba(255,255,255,.08);
+
+    --shadow:
+        0 15px 35px rgba(0,0,0,.35);
+
+    --radius:18px;
+
+    --container:1280px;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    width:min(100% - 40px,var(--container));
+    margin-inline:auto;
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+    padding:110px 0;
+}
+
+/* ===========================
+   TITLES
+=========================== */
+
+.section-title{
+
+    font-size:clamp(34px,5vw,58px);
+
+    font-weight:800;
+
+    line-height:1.1;
+
+    margin-bottom:20px;
+
+}
+
+.section-subtitle{
+
+    color:var(--text-light);
+
+    font-size:18px;
+
+    max-width:720px;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:16px 34px;
+
+    border-radius:14px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-3px);
+
+}
+
+.btn-outline{
+
+    background:transparent;
+
+    border:1px solid var(--border);
+
+}
+
+.btn-outline:hover{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0b1220;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:50px;
+
+}
+
+/* ===========================
+   SELECTION
+=========================== */
+
+::selection{
+
+    background:#2563EB;
+
+    color:white;
+
+}
