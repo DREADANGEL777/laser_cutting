@@ -1,0 +1,29 @@
+.section-heading {
+
+max-width:800px;
+
+margin-bottom:60px;
+
+}
+
+
+.section-heading h2 {
+
+font-size:clamp(36px,5vw,60px);
+
+line-height:1.1;
+
+font-weight:800;
+
+margin:20px 0;
+
+}
+
+
+.section-heading p {
+
+font-size:20px;
+
+color:#94A3B8;
+
+}

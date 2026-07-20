@@ -1,77 +1,117 @@
-import { useState } from "react";
 import "./Header.css";
 
-import { useLang } from "../../i18n/useLang";
+import {useState} from "react";
 
-export default function Header() {
+import {useLang} from "../../i18n/useLang";
 
-  const { lang, setLang, t } = useLang();
-
-  const [menuOpen, setMenuOpen] = useState(false);
-
-  const changeLanguage = (language) => {
-    setLang(language);
-  };
+import Button from "../../common/Button/Button";
 
 
-  return (
-    <header className="header">
-      <div className="container header-container">
-       <a href="#" className="logo">
-          Laser<span>Cut</span>
-        </a>
+export default function Header(){
 
-        <nav className={`nav ${menuOpen ? "active" : ""}`}>
-          <a href="#home">
-            {t.nav.home}
-          </a>
-          <a href="#services">
-            {t.nav.services}
-          </a>
-          <a href="#gallery">
-            {t.nav.gallery}
-          </a>
-          <a href="#faq">
-            {t.nav.faq}
-          </a>
-        <a href="#contact">
-            {t.nav.contact}
-          </a>
-        </nav>
 
-        <div className="header-actions">
-          <div className="language-switch">
-            <button
-              className={lang === "ua" ? "active" : ""}
-              onClick={() => changeLanguage("ua")}
-            >
-              UA
-            </button>
-            <button
-              className={lang === "en" ? "active" : ""}
-              onClick={() => changeLanguage("en")}
-            >
-              EN
-            </button>
-          </div>
+const {t,lang,setLang}=useLang();
 
-          <a
-            href="#contact"
-            className="btn header-btn"
-          >
-            {t.nav.order}
-          </a>
+const [open,setOpen]=useState(false);
 
-          <button
-            className="burger"
-            onClick={() => setMenuOpen(!menuOpen)}
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-    </header>
-  );
+
+
+return(
+
+<header className="header">
+
+
+<div className="header-container">
+
+
+<a className="logo">
+POLY<span>FORGE</span>
+</a>
+
+
+
+<nav className={open?"active":""}>
+
+
+{t.header.menu.map(item=>(
+
+<a
+
+href={item.link}
+
+key={item.link}
+
+onClick={()=>setOpen(false)}
+
+>
+
+{item.title}
+
+</a>
+
+))}
+
+
+</nav>
+
+
+
+<div className="header-actions">
+
+
+<div className="lang-switch">
+
+
+<button
+className={lang==="ua"?"active":""}
+onClick={()=>setLang("ua")}
+>
+UA
+</button>
+
+
+<button
+className={lang==="en"?"active":""}
+onClick={()=>setLang("en")}
+>
+EN
+</button>
+
+
+</div>
+
+
+
+<Button>
+
+{t.header.button}
+
+</Button>
+
+
+
+<div
+
+className="burger"
+
+onClick={()=>setOpen(!open)}
+
+>
+
+☰
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</header>
+
+)
+
 }
