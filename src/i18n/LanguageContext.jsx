@@ -2,9 +2,11 @@ import { createContext, useEffect, useState } from "react";
 import { translations } from "./index";
 
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const LanguageContext = createContext();
 
 
+// eslint-disable-next-line react/prop-types
 export default function LanguageProvider({ children }) {
 
 

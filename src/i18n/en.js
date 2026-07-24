@@ -366,6 +366,67 @@ answer:
 ]
 
 },
+contact: {
+  badge: "Order",
+
+  title: "Let's Discuss Your Project",
+
+  subtitle:
+    "Fill out the form, attach your files, and we'll get back to you as soon as possible.",
+
+  name: "Your Name",
+
+  contact: "Phone or Email",
+
+  message: "Describe your project",
+
+  uploadTitle: "Drag & Drop files here",
+
+  uploadSubtitle: "or click to browse",
+
+  supportedFormats:
+    "Supports JPG, PNG, GLB, GLTF, STL, 3MF, AMF, PDF, ZIP and more",
+
+  maxFiles: "Maximum 5 files",
+
+  maxSize: "Up to 20 MB each",
+
+  selectedFiles: "Selected Files",
+
+  remove: "Remove",
+
+  send: "Send Request",
+
+  sending: "Sending...",
+
+  success: "Your request has been sent successfully.",
+
+  error: "Something went wrong. Please try again.",
+
+  contactsTitle: "Contacts",
+
+  telegram: "Telegram",
+
+  viber: "Viber",
+
+  errors: {
+    requiredName: "Please enter your name.",
+
+    requiredContact: "Please enter phone or email.",
+
+    invalidContact: "Invalid phone or email.",
+
+    requiredMessage: "Please describe your project.",
+
+    tooManyFiles: "Maximum 5 files allowed.",
+
+    fileTooLarge: "File exceeds 20 MB.",
+
+    invalidFormat: "Unsupported file format.",
+
+    duplicateFile: "This file has already been added."
+  }
+},
 footer: {
 
 description:

@@ -366,6 +366,66 @@ answer:
 ]
 
 },
+contact: {
+  badge: "Замовлення",
+
+  title: "Обговоримо ваш проєкт",
+
+  subtitle:
+    "Заповніть форму, прикріпіть файли, і ми зв'яжемося з вами найближчим часом.",
+
+  name: "Ваше ім'я",
+
+  contact: "Телефон або Email",
+
+  message: "Опишіть ваше замовлення",
+
+  uploadTitle: "Перетягніть файли сюди",
+
+  uploadSubtitle: "або натисніть для вибору",
+
+  supportedFormats: "Підтримуються JPG, PNG, GLB, GLTF, STL, 3MF, AMF, PDF, ZIP та інші",
+
+  maxFiles: "Максимум 5 файлів",
+
+  maxSize: "До 20 MB кожен",
+
+  selectedFiles: "Вибрані файли",
+
+  remove: "Видалити",
+
+  send: "Надіслати заявку",
+
+  sending: "Відправлення...",
+
+  success: "Заявку успішно надіслано.",
+
+  error: "Сталася помилка. Спробуйте ще раз.",
+
+  contactsTitle: "Контакти",
+
+  telegram: "Telegram",
+
+  viber: "Viber",
+
+  errors: {
+    requiredName: "Вкажіть ваше ім'я.",
+
+    requiredContact: "Вкажіть телефон або Email.",
+
+    invalidContact: "Некоректний телефон або Email.",
+
+    requiredMessage: "Опишіть ваше замовлення.",
+
+    tooManyFiles: "Можна прикріпити максимум 5 файлів.",
+
+    fileTooLarge: "Файл перевищує 20 MB.",
+
+    invalidFormat: "Непідтримуваний формат файлу.",
+
+    duplicateFile: "Такий файл уже додано."
+  }
+},
 footer: {
 
 description:
