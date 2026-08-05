@@ -6,6 +6,7 @@ import { useLang } from "../../i18n/useLang";
 
 import Container from "../../common/Container/Container";
 import Badge from "../../common/Badge/Badge";
+import img2 from "../../assets/images/2.webp";
 
 export default function About() {
   const { t } = useLang();
@@ -66,11 +67,7 @@ export default function About() {
             }}
           >
             <div className="about-image-box">
-              <div>
-                <h3>{t.about.imageTitle}</h3>
-
-                <p>{t.about.imageText}</p>
-              </div>
+              <img src={img2} alt="" />
             </div>
           </motion.div>
         </div>

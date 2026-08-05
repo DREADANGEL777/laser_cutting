@@ -1,105 +1,37 @@
 import "./Footer.css";
 
-import {useLang} from "../../i18n/useLang";
+import { useLang } from "../../i18n/useLang";
 
+export default function Footer() {
+  const { t } = useLang();
 
-export default function Footer(){
+  return (
+    <footer className="footer">
+      <div className="footer-container">
+        <div>
+          <h3 className="footer-logo">POLYFORGE</h3>
 
+          <p>{t.footer.description}</p>
+        </div>
 
-const {t}=useLang();
+        <div>
+          <h4>{t.footer.nav}</h4>
 
+          <a href="#services">{t.footer.services}</a>
 
-return(
+          <a href="#gallery">{t.footer.gallery}</a>
 
-<footer className="footer">
+          <a href="#contact">{t.footer.contact}</a>
+        </div>
 
+        <div>
+          <h4>{t.footer.contacts}</h4>
 
-<div className="footer-container">
+          <p>lasercuttingadmin4225@gmail.com</p>
+        </div>
+      </div>
 
-
-<div>
-
-
-<h3 className="footer-logo">
-
-POLYFORGE
-
-</h3>
-
-
-<p>
-
-{t.footer.description}
-
-</p>
-
-
-</div>
-
-
-
-<div>
-
-
-<h4>
-Навігація
-</h4>
-
-
-<a href="#services">
-Послуги
-</a>
-
-
-<a href="#gallery">
-Роботи
-</a>
-
-
-<a href="#contact">
-Контакти
-</a>
-
-
-</div>
-
-
-
-<div>
-
-
-<h4>
-Контакти
-</h4>
-
-
-<p>
-📞 +380 XX XXX XX XX
-</p>
-
-
-<p>
-✉ email@gmail.com
-</p>
-
-
-</div>
-
-
-</div>
-
-
-
-<div className="copyright">
-
-© 2026 POLYFORGE. {t.footer.rights}
-
-</div>
-
-
-
-</footer>
-
-)
-
+      <div className="copyright">© 2026 POLYFORGE. {t.footer.rights}. {t.footer.developer}</div>
+    </footer>
+  );
 }

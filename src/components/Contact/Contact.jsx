@@ -282,12 +282,7 @@ export default function Contact() {
 
           <div className="contact-info">
             <h3>{t.contact.contactsTitle}</h3>
-
-            <p>📞 +380 XX XXX XX XX</p>
-
-            <p>✉ example@gmail.com</p>
-
-            <p>Telegram / Viber</p>
+            <p>lasercuttingadmin4225@gmail.com</p>
           </div>
         </div>
       </Container>
