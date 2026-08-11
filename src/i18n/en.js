@@ -1,4 +1,15 @@
 const en = {
+  seo: {
+    title: "Plywood Laser Cutting & CNC Routing | POLYFORGE",
+
+    description:
+      "Laser cutting and CNC routing of 5 mm plywood in Ternopil and across Ukraine. Custom plywood parts, products, packaging and components.",
+
+    ogTitle: "POLYFORGE — Plywood Laser Cutting & CNC Routing",
+
+    ogDescription:
+      "Professional laser cutting and CNC routing of 5 mm plywood in Ternopil and across Ukraine.",
+  },
   header: {
     menu: [
       {
